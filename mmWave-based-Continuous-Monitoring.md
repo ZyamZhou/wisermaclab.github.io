@@ -62,24 +62,18 @@ Non-contact sensing for vital signs and human activities utilizing wireless sign
  </p>
 </div>
 
-<article class="magic-wand" aria-labelledby="Magic-Wand">
-  <h2 id="Magic-Wand">Magic Wand: 6-DoF Extrinsic Calibration for Distributed Indoor mmWave Radars</h2>
-  <div class="paper-meta">
-    <p>Zimeng Zhou, Rong Zheng</p>
-    <div class="paper-actions">
-      <a class="demo" href="https://magic-wand-mcmaster.lemonypilot3.chatgpt.site/#demos" target="_blank" rel="noopener noreferrer" aria-label="View Magic Wand demo (opens in a new tab)">View demo</a>
-      <button type="button" disabled title="Paper not yet available" aria-label="Paper, not yet available">Paper</button>
-      <button type="button" disabled title="Code not yet available" aria-label="Code, not yet available">Code</button>
-    </div>
-  </div>
-  <a class="teaser" href="/assets/mmwave_pic/magic-wand-teaser.png" aria-label="Enlarge the Magic Wand figure">
-    <img src="/assets/mmwave_pic/magic-wand-teaser.png" width="1982" height="652" loading="lazy" alt="Walking gives the initial radar pose. Waving the reflector reduces mean rotation error from 14.33° to 10.78° and mean absolute translation error per coordinate from 34.4 to 23.9 cm." />
-  </a>
-  <h3>Abstract</h3>
+<h2 id="Magic-Wand">Magic Wand: 6-DoF Extrinsic Calibration for Distributed Indoor&nbsp;mmWave&nbsp;Radars</h2>
+<p>Zimeng Zhou, Rong Zheng &middot; <a href="https://zyamzhou.github.io/magic-wand/">Project Page</a></p>
+<div class="content_block">
   <p>Millimetre-wave (mmWave) radar has gained increasing attention in indoor sensing owing to its advantages in privacy preservation and robustness to low-light conditions. Integrating observations from multiple mmWave radars can alleviate data sparsity and extend spatial coverage beyond that achievable with a single radar. Effective fusion of radar data, however, requires accurate knowledge of the relative positions and orientations of the radars. This paper thereby presents Magic Wand, a two-stage extrinsic calibration method for distributed indoor COTS mmWave radars.</p>
-  <p>The first stage achieves one-shot six-degree-of-freedom (6-DoF) extrinsic calibration with radar observations of a single trial of walk. Specifically, we estimate tilt (roll and pitch) by aligning the normals of the fitted walking planes, heading (yaw) by aligning the projected trajectories. To further reduce calibration errors, the second stage refines the initial pose estimate using the 3D trajectory of a handheld passive reflector, the Wand. To account for both measurement and synchronisation errors, we jointly estimate an integer frame offset and a rotation correction. We also establish design criteria for the Wand and experimentally evaluate its radar detectability across different ranges and orientations.</p>
-  <p>Across nine deployments with different mounting heights and boresight elevations, Magic Wand achieved a mean rotation error of 10.78° and a mean absolute translation error of 0.239 m per coordinate relative to optical motion capture.</p>
-</article>
+  <div class="content_img" style="min-width: 0">
+    <a href="/assets/mmwave_pic/magic-wand-teaser.png" aria-label="Enlarge the Magic Wand figure">
+      <img src="/assets/mmwave_pic/magic-wand-teaser.png" loading="lazy" alt="Walking gives the initial radar pose. Waving the reflector reduces mean rotation error from 14.33° to 10.78° and mean absolute translation error per coordinate from 34.4 to 23.9 cm." />
+    </a>
+  </div>
+</div>
+<p>The first stage achieves one-shot six-degree-of-freedom (6-DoF) extrinsic calibration with radar observations of a single trial of walk. Specifically, we estimate tilt (roll and pitch) by aligning the normals of the fitted walking planes, heading (yaw) by aligning the projected trajectories. To further reduce calibration errors, the second stage refines the initial pose estimate using the 3D trajectory of a handheld passive reflector, the Wand. To account for both measurement and synchronisation errors, we jointly estimate an integer frame offset and a rotation correction. We also establish design criteria for the Wand and experimentally evaluate its radar detectability across different ranges and orientations.</p>
+<p>Across nine deployments with different mounting heights and boresight elevations, Magic Wand achieved a mean rotation error of 10.78° and a mean absolute translation error of 0.239 m per coordinate relative to optical motion capture.</p>
 
 <h1 id="Downloads"> Downloads </h1>
 <h1 id="Acknowledgment"> Acknowledgment </h1>
