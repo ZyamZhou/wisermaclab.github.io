@@ -63,7 +63,7 @@ Non-contact sensing for vital signs and human activities utilizing wireless sign
 </div>
 
 <h2 id="Magic-Wand">Magic Wand: 6-DoF Extrinsic Calibration for Distributed Indoor&nbsp;mmWave&nbsp;Radars</h2>
-<p>Zimeng Zhou, Rong Zheng &middot; <a href="https://zyamzhou.github.io/magic-wand/">Project Page</a></p>
+<p><a href="https://zyamzhou.github.io/magic-wand/">Project Page</a></p>
 <p>
   <a href="/assets/mmwave_pic/magic-wand-teaser.png" style="display: block; contain: inline-size; cursor: zoom-in;" aria-label="Enlarge the Magic Wand figure">
     <img src="/assets/mmwave_pic/magic-wand-teaser.png" width="1982" height="652" style="display: block; width: 100%; height: auto;" loading="lazy" alt="Walking gives the initial radar pose. Waving the reflector reduces mean rotation error from 14.33° to 10.78° and mean absolute translation error per coordinate from 34.4 to 23.9 cm." />
